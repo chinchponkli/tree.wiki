@@ -43,4 +43,5 @@ def postorder(root):
 ```
 
 **Time Complexity:** O(n)
+
 **Space complexity:** If we don’t consider size of stack for function calls then O(1) otherwise O(n).
