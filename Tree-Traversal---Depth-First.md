@@ -12,9 +12,11 @@ Consider the tree below:
       /       /   \
     4       5       6 
 
-Preorder traversal is: 1 2 4 3 5 6
-Inorder traversal is: 4 2 1 5 3 6
-Postorder traversal is: 4 2 5 6 3 1
+Preorder traversal is: `1 2 4 3 5 6`
+
+Inorder traversal is: `4 2 1 5 3 6`
+
+Postorder traversal is: `4 2 5 6 3 1`
 
 Please note that root is first element in preorder and last in postorder.
 
