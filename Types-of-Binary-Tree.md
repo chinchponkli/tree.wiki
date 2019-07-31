@@ -1,10 +1,10 @@
 **Full Binary Tree:** A Binary Tree is full if every node has 0 or 2 children. Following are examples of a full binary tree. We can also say a full binary tree is a binary tree in which all nodes except leaves have two children.
 
-               18
-           /       \  
-         15         30  
-        /  \        /  \
-      40    50    100   40
+              18
+            /    \  
+          15      30  
+         /  \    /  \
+       40    50 80   40
 
 
                18
